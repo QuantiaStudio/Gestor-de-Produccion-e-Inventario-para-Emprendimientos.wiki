@@ -2,12 +2,12 @@
 
 ## Integrantes
 
-| Nombre | Apellido | Usuario de GitHub |
-|--------|----------|------------------|
-|        |          |                  |
-|        |          |                  |
-|        |          |                  |
-|        |          |                  |
+| Nombre | Apellido | Rol | Usuario de GitHub |
+|--------|----------| --- | ------------------|
+|        |          |     |                   |
+|        |          |     |                   |
+|        |          |     |                   |
+|        |          |     |                   |
 
 ---
 
