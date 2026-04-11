@@ -32,6 +32,6 @@ Esta Wiki centraliza la documentación del proyecto y se actualizará progresiva
 
 ---
 
-## 📌 Nota
+## Nota
 
 Para información sobre integrantes y novedades del equipo, dirigirse a la sección correspondiente.
