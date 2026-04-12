@@ -4,11 +4,12 @@
 
 | Nombre | Apellido | Rol | Usuario de GitHub |
 |--------|----------| --- | ------------------|
-|Matías Emanuel|Sanchez|Frontend|sanchez-matias|
-|Lautaro Emanuel|Villafañe|Frontend|Lautiiv|
-|Cesia         | Cáceres         |Scrum Master/ Frontend Dev     |cesiaf                   |
-|Genaro        | Cura         |Backend Dev     |                   |
-|        |          |     |                   |
+|Matías Emanuel|Sanchez|Frontend Dev|sanchez-matias|
+|Lautaro Emanuel|Villafañe|Frontend Dev|Lautiiv|
+|Cesia         | Cáceres         |Scrum Master/ Frontend Dev     |Cesiaf                   |
+|Genaro        | Cura         |Backend Dev     |GenaroCura                   |
+|Rocío        |Altmirano          |Backend Dev     |                   |
+|Mauro        |Mendieta          |Backend Dev     |Mauroo8                   |
 ---
 
 ## Registro de Novedades
