@@ -8,7 +8,7 @@
 |Lautaro Emanuel|Villafañe|Frontend Dev|Lautiiv|
 |Cesia         | Cáceres         |Scrum Master/ Frontend Dev     |Cesiaf                   |
 |Genaro        | Cura         |Backend Dev     |GenaroCura                   |
-|Rocío        |Altmirano          |Backend Dev     |                   |
+|Rocío        |Altamirano          |Backend Dev     |                   |
 |Mauro        |Mendieta          |Backend Dev     |Mauroo8                   |
 ---
 
