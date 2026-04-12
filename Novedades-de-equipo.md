@@ -4,7 +4,7 @@
 
 | Nombre | Apellido | Rol | Usuario de GitHub |
 |--------|----------| --- | ------------------|
-|        |          |     |                   |
+|Matías Emanuel|Sanchez|Frontend|sanchez-matias|
 |        |          |     |                   |
 |        |          |     |                   |
 |        |          |     |                   |
