@@ -1,1 +1,0 @@
-[Documentación sobre el Sistema de Branching](https://docs.google.com/document/d/1Dzx5G5djEhgkGp8sj0IazF9dj9ooRJoSq62h-Tz-RPE/edit?usp=sharing)
