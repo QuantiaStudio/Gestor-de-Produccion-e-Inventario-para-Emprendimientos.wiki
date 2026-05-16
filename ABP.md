@@ -1,1 +1,0 @@
-[Documento del Proyecto](https://docs.google.com/document/d/1v67kiyIfmF-_nrirDFUKBJ7GUIyRwikxk3A3nLWn6qo/edit?tab=t.0)
