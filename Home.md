@@ -15,7 +15,7 @@ El enfoque del sistema es integrar el manejo de materia prima, productos termina
 
 ## Estado del proyecto
 
-🟡 Etapa inicial — organización del equipo y planificación.
+🟡 Etapa inicial — Maquetado de la Aplicación Web
 
 ---
 
