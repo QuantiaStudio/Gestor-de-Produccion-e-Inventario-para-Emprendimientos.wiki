@@ -22,7 +22,7 @@ El enfoque del sistema es integrar el manejo de materia prima, productos termina
 ## Secciones de la Wiki
 
 - [Novedades del equipo](https://github.com/QuantiaStudio/Gestor-de-Produccion-e-Inventario-para-Emprendimientos/wiki/Novedades-de-equipo)  
-- [ABP](https://github.com/QuantiaStudio/Gestor-de-Produccion-e-Inventario-para-Emprendimientos/wiki/ABP)  
+- [Documentación Importante del Proyecto](https://github.com/QuantiaStudio/Gestor-de-Produccion-e-Inventario-para-Emprendimientos/wiki/Documentaci%C3%B3n-del-Proyecto)  
 
 ---
 
