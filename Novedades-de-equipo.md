@@ -116,3 +116,46 @@ Estas decisiones fortalecen la escalabilidad y mantenibilidad del sistema.
 * Se resolvió mantener coherencia entre navbar y footer en las páginas públicas.
 * Se confirmó la fecha límite de entrega para la Evidencia 2.
 
+--- 
+
+# Viernes, 5 de junio, 2026
+
+### Descripción
+
+El equipo realizó una reunión extraordinaria de coordinación mediante meet con el objetivo de revisar la devolución de la Evidencia 2 y organizar las tareas necesarias para implementar las correcciones solicitadas.
+
+Durante el encuentro se analizaron los aspectos observados en el modelado UML y en la documentación entregada, identificando los cambios requeridos para adecuar el proyecto a los criterios de evaluación. Asimismo, se avanzó en la elaboración de las historias de usuario y en la documentación del flujo completo de casos de uso, contemplando tanto la perspectiva del usuario como la del administrador.
+
+En paralelo, se realizaron tareas técnicas vinculadas al desarrollo de las vistas, incluyendo la integración de Bootstrap para mejorar la adaptabilidad de la interfaz y la corrección de errores detectados mediante las validaciones W3C. También se repasó la estrategia de trabajo colaborativo definida previamente, verificando la utilización de ramas por funcionalidad y las convenciones de commits establecidas por el equipo.
+
+Al finalizar la reunión, las tareas pendientes quedaron distribuidas entre los integrantes para continuar el trabajo de forma paralela y completar las correcciones antes de la entrega.
+--- 
+### Impacto en el proyecto
+
+* Permitió organizar las actividades necesarias para atender las observaciones realizadas sobre la Evidencia 2.
+* Se avanzó en la corrección del modelado UML y de la documentación asociada.
+* La integración de Bootstrap mejora la responsividad y mantenibilidad de las interfaces.
+* La corrección de errores de validación fortalece la calidad técnica de las vistas desarrolladas.
+* La documentación del flujo completo de casos de uso amplía el nivel de detalle del análisis funcional.
+* El repaso de las prácticas de trabajo colaborativo contribuye a mantener la consistencia del desarrollo.
+* La distribución de tareas facilita el avance simultáneo de las actividades pendientes.
+--- 
+### Acciones tomadas
+
+1. Se realizaron correcciones menores en las ramas `main` y `develop`, solucionando enlaces rotos y preparando la base del proyecto para continuar el desarrollo.
+2. Se integró Bootstrap en la rama `develop`, permitiendo que el resto del equipo incorporara los cambios mediante sincronización con el repositorio.
+3. Se corrigieron errores de validación W3C presentes en las vistas del Landing Page y del Dashboard de Usuario.
+4. Se revisó la estrategia de trabajo basada en ramas por funcionalidad derivadas de `develop`, previamente definida por el equipo.
+5. Se repasaron las convenciones de commits acordadas con anterioridad para mantener la claridad y trazabilidad del historial del repositorio.
+6. Se avanzó con la documentación de historias de usuario en un documento compartido.
+7. Se identificó la necesidad de completar el flujo integral de casos de uso del sistema, contemplando la interacción entre los distintos módulos y actores.
+8. Se realizaron correcciones sobre los diagramas UML en el proyecto colaborativo de draw.io.
+--- 
+### Notas del equipo
+
+* Se mantuvo la estrategia de trabajo colaborativo y control de versiones definida en reuniones anteriores.
+* Se recordó que las historias de usuario y el flujo completo de casos de uso constituyen documentos independientes y complementarios.
+* Se acordó representar el flujo completo del sistema mediante la secuencia de operaciones entre los distintos módulos y actores involucrados.
+* Las tareas pendientes quedaron asignadas a responsables específicos para facilitar su seguimiento.
+* Se continuará actualizando la documentación principal con las correcciones realizadas en modelado y análisis antes de la entrega final.
+
