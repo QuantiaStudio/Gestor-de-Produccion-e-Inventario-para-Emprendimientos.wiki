@@ -54,6 +54,7 @@ Permitió establecer una base sólida para el desarrollo, definiendo claramente 
 ## Lunes, 11 de mayo, 2026
 
 ### **Descripción:**
+
 En la reunión se definió la organización general del sprint, estableciendo la distribución de tareas entre los integrantes para el desarrollo de la Landing Page, el Dashboard de Administrador, el Dashboard de Usuario y la sección “Quiénes Somos”, además de los elementos comunes como el header, footer y la hoja de estilos global.
 
 Se acordó trabajar con una estructura visual unificada, utilizando una paleta de colores basada en violeta como color principal y aplicando un diseño coherente y minimalista en todas las vistas, siguiendo una guía de estilos compartida para garantizar consistencia.
