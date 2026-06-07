@@ -119,7 +119,7 @@ Estas decisiones fortalecen la escalabilidad y mantenibilidad del sistema.
 
 --- 
 
-# Viernes, 5 de junio, 2026
+## Viernes, 5 de junio, 2026
 
 ### Descripción
 
