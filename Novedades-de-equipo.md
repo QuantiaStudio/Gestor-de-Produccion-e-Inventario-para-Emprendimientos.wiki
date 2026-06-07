@@ -130,7 +130,9 @@ Durante el encuentro se analizaron los aspectos observados en el modelado UML y 
 En paralelo, se realizaron tareas técnicas vinculadas al desarrollo de las vistas, incluyendo la integración de Bootstrap para mejorar la adaptabilidad de la interfaz y la corrección de errores detectados mediante las validaciones W3C. También se repasó la estrategia de trabajo colaborativo definida previamente, verificando la utilización de ramas por funcionalidad y las convenciones de commits establecidas por el equipo.
 
 Al finalizar la reunión, las tareas pendientes quedaron distribuidas entre los integrantes para continuar el trabajo de forma paralela y completar las correcciones antes de la entrega.
+
 --- 
+
 ### Impacto en el proyecto
 
 * Permitió organizar las actividades necesarias para atender las observaciones realizadas sobre la Evidencia 2.
