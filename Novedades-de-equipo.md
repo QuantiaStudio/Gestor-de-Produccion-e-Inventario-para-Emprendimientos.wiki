@@ -162,3 +162,60 @@ Al finalizar la reunión, las tareas pendientes quedaron distribuidas entre los 
 * Las tareas pendientes quedaron asignadas a responsables específicos para facilitar su seguimiento.
 * Se continuará actualizando la documentación principal con las correcciones realizadas en modelado y análisis antes de la entrega final.
 
+Sí. De hecho, para la **Wiki → Novedades del Equipo**, conviene agregar una última entrada correspondiente al **07 de junio de 2026**, porque muestra que el equipo continuó trabajando hasta el cierre de la evidencia y deja registro de las correcciones finales solicitadas por la profesora.
+
+Podrías agregar algo así:
+
+---
+
+# Sábado, 7 de junio de 2026
+
+**Tipo:** Cierre de Sprint / Correcciones EV3
+
+## Descripción
+
+El equipo realizó una reunión de seguimiento con el objetivo de finalizar las tareas correspondientes a la Evidencia 3 y verificar que todas las observaciones realizadas en la devolución de la Evidencia 2 hubieran sido atendidas.
+
+Durante la jornada se completaron las vistas pendientes del Dashboard de Usuario y Dashboard de Administrador, incorporando las funcionalidades asociadas a los casos de uso definidos para los módulos de Producción, Productos, Materias Primas y Gestión de Usuarios.
+
+Además, se revisaron los diagramas UML para adecuarlos a las correcciones sugeridas, eliminando elementos que no representaban casos de uso válidos y ajustando las relaciones <<include>> y <<extend>> según las recomendaciones docentes.
+
+También se verificó la correcta integración de Bootstrap en las distintas vistas, la consistencia visual del sistema y la navegación según roles, garantizando coherencia entre el modelado, las historias de usuario y las páginas desarrolladas.
+
+Finalmente, se revisó la documentación general del proyecto, incluyendo Wiki, Casos de Uso, Historias de Usuario, Documento ABP y Sistema de Branching, dejando preparada la versión final para la entrega.
+
+---
+
+## Impacto en el proyecto
+
+* Se completaron todas las vistas requeridas para la Evidencia 3.
+* Se alineó el desarrollo visual con los casos de uso definidos.
+* Se corrigieron observaciones pendientes de modelado UML.
+* Se mejoró la navegación según roles de usuario y administrador.
+* Se fortaleció la coherencia entre documentación, modelado y desarrollo.
+* Se consolidó la integración de Bootstrap para garantizar responsividad.
+* Se preparó una versión final estable del proyecto para su entrega.
+
+---
+
+## Acciones tomadas
+
+* Finalización de las vistas de Producción, Productos y Gestión de Usuarios.
+* Revisión y corrección de los diagramas de casos de uso.
+* Actualización de historias de usuario y documentación funcional.
+* Verificación de la navegación por roles.
+* Revisión de estilos compartidos y estructura responsive.
+* Corrección de detalles visuales detectados durante las pruebas.
+* Sincronización de ramas y revisión de commits pendientes.
+* Preparación de la versión final para entrega.
+
+---
+
+## Notas del equipo
+
+* Se verificó que todas las funcionalidades representadas en las maquetas tengan relación con los casos de uso modelados.
+* Se mantuvo el flujo de trabajo basado en ramas por funcionalidad.
+* Se reforzó la importancia de documentar adecuadamente las decisiones tomadas durante el desarrollo.
+* Se acordó realizar una revisión final conjunta antes de la entrega definitiva.
+* El proyecto quedó listo para la presentación de la Evidencia 3.
+
