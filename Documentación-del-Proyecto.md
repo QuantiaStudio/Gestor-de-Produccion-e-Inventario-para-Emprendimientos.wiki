@@ -5,6 +5,5 @@
 ## [Documentación de Reglas de Negocio](https://docs.google.com/document/d/1SANhHcQFgZhtrZd4wKdisd3DleY7fqkDN6073_pqiHk/edit?tab=t.0)
 ## [Manual de Diseño Visual](https://docs.google.com/document/d/1knX3b1HcgE2DmTPd626OQcvmkE9fu1brx9l6XgO-7oc/edit?usp=drive_link)
 ## [Documento de Diagramas E-R y MR](https://docs.google.com/document/d/1ttOWuXxR7Cmx8pIaV7FSz3i7tnTXExfX4kr5hpf_dis/edit?usp=drive_link)
-## [Fronent Development Guide](https://docs.google.com/document/d/1Lt4JPmuBs3wiZPK4dld-lSFRrFusW8mz3cIgmeK-jww/edit?usp=drive_link)
 ## [Matriz de Descomposición de Histrias de Usuario en Tasks](https://docs.google.com/document/d/1Vfz3_mk2p1GM23_08VShhTlwiIt4UWR_yFujdNt3NSw/edit?usp=drive_link)
 ## [Planificador de Sprint](https://docs.google.com/spreadsheets/d/1dm6FzervZsdlyFdrih0n-tVuArRMQ2DW/edit?usp=drive_link&ouid=107889728784092731376&rtpof=true&sd=true)
