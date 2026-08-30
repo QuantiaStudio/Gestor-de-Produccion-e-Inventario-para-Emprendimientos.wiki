@@ -87,3 +87,5 @@ Esta decisión permitió al equipo concentrar el tiempo disponible en el anális
 
 El uso de esta herramienta no reemplazó el trabajo de análisis y diseño realizado por el equipo, sino que permitió agilizar una parte específica del proceso de implementación y representación del modelo.
 
+### [MMD (Mermaid Syntax Code)](https://docs.google.com/document/d/1xuATPCvXgYMz-pTZyP2eXDBzauNahujpU9XqdROuaJA/edit?usp=drive_link)
+### [MySQL Code](https://docs.google.com/document/d/1TAlrTIu5OmO_vb2tWeE7S_QX78fXsSI5lNl8yUaCGBA/edit?usp=drive_link)
