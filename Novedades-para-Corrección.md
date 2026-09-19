@@ -93,3 +93,4 @@ El uso de esta herramienta no reemplazó el trabajo de análisis y diseño reali
 
 # Herramienta utilizada para creación del Diagrama BPMN
 Para diagramar el BPMN utilizamos el programa Bizagi Modeler
+#### https://www.bizagi.com/es/plataforma/modeler
