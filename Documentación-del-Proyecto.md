@@ -7,3 +7,4 @@
 ## [Documento de Diagramas E-R y MR](https://docs.google.com/document/d/1ttOWuXxR7Cmx8pIaV7FSz3i7tnTXExfX4kr5hpf_dis/edit?usp=drive_link)
 ## [Matriz de Descomposición de Histrias de Usuario en Tasks](https://docs.google.com/document/d/1Vfz3_mk2p1GM23_08VShhTlwiIt4UWR_yFujdNt3NSw/edit?usp=drive_link)
 ## [Planificador de Sprint](https://docs.google.com/spreadsheets/d/1dm6FzervZsdlyFdrih0n-tVuArRMQ2DW/edit?usp=drive_link&ouid=107889728784092731376&rtpof=true&sd=true)
+## [Documento de Diagrama BPMN](https://drive.google.com/file/d/1o7fK3C5JLCjjVp58mafuzX19tIGRjnBT/view?usp=drive_link)
