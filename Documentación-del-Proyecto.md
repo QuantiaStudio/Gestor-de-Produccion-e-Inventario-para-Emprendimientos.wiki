@@ -9,7 +9,7 @@
 ## [Documento de Diagrama de Componentes](https://drive.google.com/file/d/1QCWIO7pjuJgAX0kv6AYvfPDR7ZtBTM4A/view?usp=drive_link)
 ## [Documento de Diagrama de Secuencia](https://drive.google.com/drive/folders/1Ibs-OiVhqNZZwARdB814lZUI5p5JfTqj)
 
-## ENTREGABLES DE PROGRAMACIÓN II
+# ENTREGABLES DE PROGRAMACIÓN II
 ## [Documentación sobre el Sistema de Branching](https://docs.google.com/document/d/1Dzx5G5djEhgkGp8sj0IazF9dj9ooRJoSq62h-Tz-RPE/edit?usp=sharing)
 
 
